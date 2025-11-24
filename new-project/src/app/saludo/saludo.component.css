@@ -1,0 +1,11 @@
+.resaltado {
+  background-color: blue;
+  font-weight: bold;
+  color: white;
+}
+
+.normal {
+  background-color: black;
+  font-weight: normal;
+  color: white;
+}

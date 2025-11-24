@@ -1,0 +1,43 @@
+<p>{{saludo}}</p>
+<p>{{contador}}</p>
+
+<button [disabled]="deshabilitador" (click)="cambiar()">boton</button>
+<button (click)="incrementarContador()">Incrementar</button>
+
+@if (deshabilitador) {
+<p>El botón está deshabilitado.</p>
+}
+
+@if (frutas.length > 0) {
+@for (fruta of frutas; track fruta) {
+<p>{{fruta}}</p>
+}
+} @else {
+<p>No hay frutas en el arreglo.</p>
+}
+
+<form action="">
+  <input type="text" placeholder="Agrega fruta" [(ngModel)]="newFruta" name="fruta">
+  <button type="button" (click)="agregarFruta()">Agregar Fruta</button>
+  <button type="button" (click)="eliminarFruta()">Eliminar fruta</button>
+</form>
+
+<form action="">
+  <input type="text" name="nombre" id="" [(ngModel)]="nombre">
+  <input type="text" name="apellido" id="" [(ngModel)]="apellido">
+  <input type="text" (keyup)="onKeyUp($event)">
+</form>
+
+<p>{{nombre}}</p>
+<p>{{apellido}}</p>
+<p>{{teclaPresionada}}</p>
+
+<div [ngStyle]="{'background-color': 'blue', 'color': 'white', 'padding': '10px'}">
+  <p>Un div con clase dinámica</p>
+</div>
+
+<div [ngClass]="{'resaltado': contador % 2 === 0, 'normal': contador % 2 !== 0}">
+  <p>Un div con clase dinámica</p>
+</div>
+
+<img [attr.src]="imagenUrl" [attr.alt]="imageDescription">

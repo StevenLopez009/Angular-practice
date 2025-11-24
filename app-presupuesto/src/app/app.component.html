@@ -1,0 +1,16 @@
+<div class="container my-5">
+  <app-cabecero [presupuestoTotal]="getPresupuestoTotal()" [ingresoTotal]="getIngresoTotal()"
+    [porcentajeTotal]="getPorcentajeTotal()" [egresoTotal]="getEgresoTotal()" />
+
+  <app-formulario />
+
+  <div class="row mt-4">
+    <div class="col-md-6">
+      <app-ingreso />
+    </div>
+    <div class="col-md-6">
+      <app-egreso />
+    </div>
+  </div>
+
+</div>
