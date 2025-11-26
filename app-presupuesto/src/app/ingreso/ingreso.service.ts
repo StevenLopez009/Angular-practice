@@ -10,4 +10,9 @@ export class IngresoService {
     new Ingreso('Venta coche', 1500)
   ];
 
+  eliminar(ingreso: Ingreso) {
+    const indice = this.ingresos.indexOf(ingreso);
+    this.ingresos.splice(indice, 1);
+  }
+
 }

@@ -5,11 +5,11 @@
   <app-formulario />
 
   <div class="row mt-4">
-    <div class="col-md-6">
+    <div class="col-md-6 ">
       <app-ingreso />
     </div>
     <div class="col-md-6">
-      <app-egreso />
+      <app-egreso [ingresoTotal]="getIngresoTotal()" />
     </div>
   </div>
 
