@@ -1,0 +1,17 @@
+<h5>Detalle Producto</h5>
+<form class="d-flex justify-content-between align-items-center my-4 w-50 mx-auto" action="">
+  <div class="d-flex justify-content-between align-items-center">
+    <input type="text" id="descripcion" name="descripcion" placeholder="Descripcion del producto"
+      class="form-control me-2 w-75" autocomplete="off" [(ngModel)]="descripcionInput" />
+    <input type="number" id="precio" name="precio" placeholder="Precio" class="form-control me-2 w-25"
+      [(ngModel)]="precioInput" />
+  </div>
+  <div class="d-flex justify-content-center mt-3">
+    <button type="submit" class="btn btn-primary" (click)="guardarProducto()">Guardar</button>
+    @if (llaveProducto !== null) {
+    <button type="button" class="btn btn-danger" (click)="eliminarProducto()">Eliminar</button>
+    }
+    <button type="button" class="btn btn-danger" (click)="cancelar()">Cancelar</button>
+  </div>
+
+</form>
